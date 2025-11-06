@@ -1,0 +1,51 @@
+ body { 
+    font-family: system-ui, Arial; 
+    margin:0; 
+    padding:0; }
+
+ .container { 
+    padding: 16px; }
+
+ header {
+     text-align:center; 
+     margin-bottom:12px; }
+
+ main { 
+    display:flex; 
+    gap: 16px; }
+
+ .left { 
+    flex: 1; }
+
+ .right { 
+    width: 320px; }
+
+ .products-grid { 
+    display:grid; 
+    grid-template-columns: repeat(autofit,minmax(180px,1fr)); 
+    gap:12px; }
+
+ .card { 
+    border:1px solid #ddd; 
+    padding:12px; 
+    border-radius:8px; 
+    display:flex;
+ flex-direction:column; 
+ gap:8px; }
+
+ .card-name { font-weight:600 }
+ .card-price { font-size:0.95rem }
+ .card button { margin-top:auto }
+ .cart { border:1px solid #eee; padding:10px; border-radius:8px; }
+ .cart-item { display:flex; gap:8px; align-items:center; justify-content:space-between; padding:6px 0 }
+ .qty { width:60px }
+ .checkout { margin-top:12px; display:flex; flex-direction:column; gap:8px }
+ .checkout input { padding:8px }
+ .modal { position:fixed; left:0; right:0; top:0; bottom:0; display:flex; align-items:center; justify-content:center; background: rgba(0,0,0,0.4); 
+}
+ .modal-content { background:white; padding:20px; border-radius:8px; min-width:
+ 300px }
+ @media (max-width:800px){
+ main { flex-direction:column }
+ .right { width:100% }
+ }
